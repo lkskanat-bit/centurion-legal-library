@@ -2,6 +2,8 @@
 
 [Юридическая компания «Центурион»](https://centurionlaw.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library) · Челябинск, Россия
 
+[150 руководств](https://lkskanat-bit.github.io/centurion-legal-library/guides/) · [100 документов](https://lkskanat-bit.github.io/centurion-legal-library/templates/) · [20 калькуляторов](https://lkskanat-bit.github.io/centurion-legal-library/) · [1 000 вопросов](https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html) · [Исследования](https://lkskanat-bit.github.io/centurion-legal-library/guides/research.html)
+
 [В библиотеку](../README.md) · [Формы](../templates/README.md)
 
 160 материалов на сайтах компании. Ссылки проверены 20 декабря 2026 года. Актуальность конкретной нормы сверяйте на дату события.

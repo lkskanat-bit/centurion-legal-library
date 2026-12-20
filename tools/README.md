@@ -2,7 +2,7 @@
 
 [Юридическая компания «Центурион»](https://centurionlaw.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library) · Челябинск, Россия
 
-[Руководства](https://lkskanat-bit.github.io/centurion-legal-library/guides/) · [Выбор документа](https://lkskanat-bit.github.io/centurion-legal-library/templates/) · [Ответы на вопросы](https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html) · [О проекте](https://lkskanat-bit.github.io/centurion-legal-library/guides/about.html)
+[150 руководств](https://lkskanat-bit.github.io/centurion-legal-library/guides/) · [100 документов](https://lkskanat-bit.github.io/centurion-legal-library/templates/) · [20 калькуляторов](https://lkskanat-bit.github.io/centurion-legal-library/) · [1 000 вопросов](https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html) · [Исследования](https://lkskanat-bit.github.io/centurion-legal-library/guides/research.html)
 
 **[Открыть калькуляторы онлайн](https://lkskanat-bit.github.io/centurion-legal-library/)**
 
@@ -10,7 +10,7 @@
 
 Дата проверки: 20.12.2026.
 
-Пять инструментов для юридических расчётов. Они показывают арифметику по введённым данным; применимость правовой нормы и состав обязательства устанавливаются по документам. В учебных примерах по долгам и процентам сведения и ставки вымышлены.
+Двадцать инструментов для юридических расчётов. Они показывают арифметику по введённым данным; применимость правовой нормы и состав обязательства устанавливаются по документам. В учебных примерах по долгам и процентам сведения и ставки вымышлены.
 
 ## Запуск
 
@@ -113,3 +113,21 @@ console.log(interest({principal:'10000', from:'2024-01-01', to:'2024-01-01',
 ```
 
 Денежные суммы передавайте строками в рублях. Каждую операцию или период ставки начинайте с новой строки. Порядок полей показан в примере. При некорректных данных модуль выбрасывает исключение. Для JSON-каталога используйте [catalog.json](../catalog.json).
+
+## Дополнительные расчёты
+
+- [Алименты в долях от дохода](extra/alimony.html)
+- [Компенсация за задержку зарплаты](extra/wage-delay.html)
+- [Компенсация неиспользованного отпуска](extra/vacation.html)
+- [Неустойка за нарушение требований по товару](extra/consumer-goods.html)
+- [Неустойка за просрочку работы или услуги](extra/consumer-work.html)
+- [Неустойка за задержку предоплаченного товара](extra/consumer-prepay.html)
+- [Неустойка по ДДУ по заданным параметрам](extra/ddu.html)
+- [Процессуальный срок в днях по заданному календарю](extra/gpk-days.html)
+- [Исполнительский сбор по параметрам постановления](extra/enforcement-fee.html)
+- [Удержание из дохода с сохранением суммы](extra/withholding.html)
+- [Равные наследственные доли](extra/inheritance.html)
+- [Раздел имущества и компенсация супругу](extra/spouses.html)
+- [Неустойка ОСАГО по выбранному основанию](extra/osago.html)
+- [Пропорциональное распределение судебных расходов](extra/court-costs.html)
+- [Индексация по введённым индексам](extra/indexation.html)

@@ -1,225 +1,1257 @@
 {
-  "publisher": "Юридическая компания «Центурион»",
-  "pages": [
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/",
-      "title": "Юридические калькуляторы онлайн — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/",
-      "title": "Практические руководства — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/about.html",
-      "title": "О юридической библиотеке — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/business-1.html",
-      "title": "Как провести зачет встречных требований — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/business-2.html",
-      "title": "Долг компании оплатило третье лицо — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/business.html",
-      "title": "Контрагент не оплатил поставку — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/debits-1.html",
-      "title": "Долг погашен, но удержания продолжаются — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/debits-2.html",
-      "title": "Как проверить исполнительский сбор после оплаты долга — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/debits.html",
-      "title": "Деньги удержали дважды — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/enforcement-1.html",
-      "title": "Как взыскателю ознакомиться с материалами у пристава — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/enforcement-2.html",
-      "title": "Что делать взыскателю после окончания производства без взыскания — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/enforcement.html",
-      "title": "Решение есть, но деньги не поступили — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/flat-1.html",
-      "title": "Застройщик задерживает передачу квартиры — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/flat-2.html",
-      "title": "В квартире долго нет горячей воды: как потребовать перерасчёт — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/flat.html",
-      "title": "В новой квартире обнаружены дефекты — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/goods-1.html",
-      "title": "Как обменять качественный товар из обычного магазина — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/goods-2.html",
-      "title": "Как отказаться от качественного товара, заказанного дистанционно — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/goods.html",
-      "title": "Покупка оказалась с недостатком — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/interest-1.html",
-      "title": "Проценты по займу: проверить плату за пользование деньгами — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/interest-2.html",
-      "title": "Как возразить против начисленных процентов за просрочку — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/interest.html",
-      "title": "Нужно проверить расчёт процентов — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/loan-1.html",
-      "title": "Как вернуть заем досрочно — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/loan-2.html",
-      "title": "Расписка есть, но деньги передали не полностью — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/loan.html",
-      "title": "Деньги по расписке не вернули — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/minimum-1.html",
-      "title": "Списали социальную выплату: как подтвердить её назначение — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/minimum-2.html",
-      "title": "Как проверить удержания из зарплаты по исполнительному документу — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/minimum.html",
-      "title": "После удержаний не хватает на жизнь — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/order-1.html",
-      "title": "Как вернуть деньги после отмены судебного приказа — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/order-2.html",
-      "title": "После отмены приказа взыскатель подал иск — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/order.html",
-      "title": "О приказе стало известно из банковской выписки — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html",
-      "title": "Ответы на вопросы по юридической практике — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/repair-1.html",
-      "title": "Подрядчик задерживает ремонт квартиры — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/repair-2.html",
-      "title": "Как отказаться от ремонта, если планы изменились — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/repair.html",
-      "title": "Подрядчик плохо сделал ремонт — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/",
-      "title": "Бланки юридических документов — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/01-kopiya-prikaza.html",
-      "title": "Запрос копии судебного приказа — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/02-vozrazheniya.html",
-      "title": "Возражения на судебный приказ — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/03-vosstanovlenie-sroka.html",
-      "title": "Ходатайство о восстановлении срока — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/04-prozhitochnyy-minimum.html",
-      "title": "Заявление о сохранении прожиточного минимума — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/05-vozvrat-izlishnego.html",
-      "title": "Заявление о возврате излишне взысканного — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/06-akt-nedostatkov.html",
-      "title": "Акт осмотра и фиксации недостатков — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/07-pretenziya-zastroyshchiku.html",
-      "title": "Претензия застройщику о недостатках — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/08-pretenziya-podryadchiku.html",
-      "title": "Претензия подрядчику по качеству ремонта — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/09-vozvrat-tovara.html",
-      "title": "Требование о возврате денег за товар с недостатком — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/10-opis-prilozheniy.html",
-      "title": "Опись приложений — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/11-trebovanie-po-raspiske.html",
-      "title": "Требование о возврате займа по расписке — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/12-pretenziya-ooo.html",
-      "title": "Досудебная претензия организации — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/13-akt-sverki.html",
-      "title": "Акт сверки взаимных расчетов — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/14-chastichnye-oplaty.html",
-      "title": "Таблица частичных оплат — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/15-raschet-protsentov.html",
-      "title": "Приложение с расчетом процентов по статье 395 ГК РФ — ЮК «Центурион»"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/balance.html",
-      "title": "Остаток основного долга · Центурион"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/contract-penalty.html",
-      "title": "Договорная неустойка · Центурион"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/court-fees.html",
-      "title": "Судебная госпошлина · Центурион"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/interest.html",
-      "title": "Проценты по статье 395 ГК РФ · Центурион"
-    },
-    {
-      "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/reconciliation.html",
-      "title": "Сверка списаний · Центурион"
-    }
-  ]
+ "publisher": "Юридическая компания «Центурион»",
+ "pages": [
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/",
+   "title": "Юридические калькуляторы онлайн — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/",
+   "title": "150 практических руководств — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/about.html",
+   "title": "О юридической библиотеке — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-direktoru-direktor-konkuriruyushchey-kompanii.html",
+   "title": "Вопросы по теме. Директор развивает конкурирующий бизнес: как оценить риск взыскания убытков — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-direktoru-dokumenty-konkursnomu-upravlyayushchemu.html",
+   "title": "Вопросы по теме. Документы не переданы конкурсному управляющему: как директору подготовить защиту — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-direktoru-kompensaciya-direktoru-po-resheniyu-uchastnikov.html",
+   "title": "Вопросы по теме. Компания прекращает договор с директором: как рассчитать компенсацию — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-direktoru-podotchetnye-dengi-direktora.html",
+   "title": "Вопросы по теме. Директору предъявили подотчётные суммы: как подтвердить расходы и проверить остаток — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-direktoru-sdelka-s-zainteresovannostyu-direktor-ooo.html",
+   "title": "Вопросы по теме. Директор ООО планирует сделку с заинтересованностью: что проверить до подписания — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-direktoru-uvolnenie-direktora-net-zameny.html",
+   "title": "Вопросы по теме. Директор увольняется, а участники не назначают замену: что делать — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-ekspertiza-v-arbitrazhe.html",
+   "title": "Вопросы по теме. Экспертиза в арбитраже: как компании подготовить вопросы, материалы и оплату — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-falsifikaciya-dokazatelstva-arbitrazh.html",
+   "title": "Вопросы по теме. Компания сомневается в подлинности документа: как заявить о фальсификации в арбитраже — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-isk-bez-dvizheniya-arbitrazh.html",
+   "title": "Вопросы по теме. Арбитраж оставил иск компании без движения: как устранить недостатки — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-neyavka-istca-arbitrazh.html",
+   "title": "Вопросы по теме. Представитель истца не может прийти в арбитраж: что сделать компании до заседания — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-novye-dokazatelstva-apellyaciya.html",
+   "title": "Вопросы по теме. Новые документы в арбитражной апелляции: когда суд примет доказательства компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-oplata-dolga-posle-podachi-iska.html",
+   "title": "Вопросы по теме. Должник заплатил после подачи иска: что кредитору сообщить арбитражному суду — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-oplata-dolga-tretim-licom.html",
+   "title": "Вопросы по теме. За контрагента заплатила другая компания: как кредитору проверить платёж — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-perehod-iz-uproshchennogo-proizvodstva-arbitrazh.html",
+   "title": "Вопросы по теме. Арбитражное дело перешло из упрощённого производства в обычное: что делать компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-rassrochka-ispolneniya-resheniya.html",
+   "title": "Вопросы по теме. Компания не может исполнить решение арбитража сразу: как просить рассрочку — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-raz-yasnenie-resheniya-arbitrazha.html",
+   "title": "Вопросы по теме. В решении арбитража ошибка или неясность: как подготовить обращение в суд — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-tekushchiy-dolg-kontragenta-v-bankrotstve.html",
+   "title": "Вопросы по теме. Контрагент банкротится и не платит: как кредитору проверить текущий долг — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-uderzhanie-veshchi-podryadchikom.html",
+   "title": "Вопросы по теме. Заказчик не оплатил ремонт: когда подрядчик может удержать оборудование — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-uvedomlenie-ob-ustupke-dolga.html",
+   "title": "Вопросы по теме. Компания получила уведомление об уступке долга: кому платить — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-vstrechnyy-isk-arbitrazh.html",
+   "title": "Вопросы по теме. Компания хочет подать встречный иск в арбитраже: когда его рассмотрят вместе с первоначальным — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-dolgi-biznesa-zamena-nenadlezhashchego-otvetchika.html",
+   "title": "Вопросы по теме. Иск предъявлен не тому юрлицу: как компании проверить замену ответчика в арбитраже — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-nalogi-ekspertiza-fns-prava-nalogoplatelshchika.html",
+   "title": "Вопросы по теме. ФНС назначила экспертизу: как компании поставить вопросы и проверить заключение — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-nalogi-osmotr-pomeshcheniy-fns.html",
+   "title": "Вопросы по теме. ФНС проводит осмотр помещений компании: что проверить во время процедуры — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-nalogi-povtornoe-istrebo-dokumentov-fns.html",
+   "title": "Вопросы по теме. ФНС снова требует документы, которые компания уже отправляла: как ответить — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-nalogi-poyasneniya-fns-ubytok-deklaraciya.html",
+   "title": "Вопросы по теме. ФНС запросила пояснения по убытку в декларации: что подготовить компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-nalogi-prodlenie-sroka-predstavleniya-dokumentov-fns.html",
+   "title": "Вопросы по теме. ФНС требует документы, но компания не успевает: как попросить продлить срок — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-nalogi-proverit-raschet-peney-fns.html",
+   "title": "Вопросы по теме. ФНС начислила пени: как компании проверить расчет по ЕНС — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-nalogi-vyemka-dokumentov-fns.html",
+   "title": "Вопросы по теме. Налоговая проводит выемку документов: что проверить представителю компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-personalnye-dannye-avtomaticheskoe-reshenie-o-kliente.html",
+   "title": "Вопросы по теме. Система автоматически отказала клиенту: что проверить компании по закону о персональных данных — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-personalnye-dannye-bumazhnye-ankety-klientov.html",
+   "title": "Вопросы по теме. Бумажные анкеты клиентов: как компании организовать хранение и доступ — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-personalnye-dannye-kontakty-rodstvennikov-rabotnika.html",
+   "title": "Вопросы по теме. Экстренные контакты работника: как компании законно обращаться с данными родственников — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-personalnye-dannye-pasport-posetitelya-propusknoy-rezhim.html",
+   "title": "Вопросы по теме. Паспорт посетителя на входе: что компании проверить в пропускном режиме — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-rabotodatelu-donor-krovi-dni-otdyha.html",
+   "title": "Вопросы по теме. Сотрудник сдал кровь: как работодателю оформить отдых и оплату — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-rabotodatelu-rabotnika-vyzvali-svidetelem-v-sud.html",
+   "title": "Вопросы по теме. Работника вызвали свидетелем в суд: как работодателю оформить отсутствие — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/answers-rabotodatelu-srochnyy-dogovor-beremennost.html",
+   "title": "Вопросы по теме. У беременной сотрудницы истекает срочный договор: что делать работодателю — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/business-1.html",
+   "title": "Как провести зачет встречных требований — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/business-2.html",
+   "title": "Долг компании оплатило третье лицо — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/business.html",
+   "title": "Контрагент не оплатил поставку — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-direktoru-doverennost-pri-smene-direktora.html",
+   "title": "Проверочный лист. Действует ли доверенность при смене директора компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-direktoru-kak-direktoru-vozrazit-na-reshenie-uchastnikov.html",
+   "title": "Проверочный лист. Как директору зафиксировать возражения против указания участников — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-direktoru-kak-odobrit-krupnuyu-sdelku-ooo.html",
+   "title": "Проверочный лист. Как одобрить крупную сделку ООО — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-direktoru-kak-proverit-davnost-po-ubytkam-direktora.html",
+   "title": "Проверочный лист. Как проверить исковую давность по требованию об убытках директора — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-direktoru-kak-zayavit-strahovoy-sluchay-do.html",
+   "title": "Проверочный лист. Как сообщить страховщику о требовании к директору по полису D&O — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-direktoru-rashody-na-advokata.html",
+   "title": "Проверочный лист. Компания оплатила адвоката директора: когда расходы оспаривают как личные убытки — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-akt-sverki.html",
+   "title": "Проверочный лист. Покупатель подписал акт сверки: что он доказывает в споре о долге — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-arenda.html",
+   "title": "Проверочный лист. Арендатор не платит: как арендодателю рассчитать задолженность — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-bez-dogovora.html",
+   "title": "Проверочный лист. Товар передан без подписанного договора: на чем строить требование оплаты — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-iskovaya-davnost.html",
+   "title": "Проверочный лист. Срок взыскания долга компании: начало, перерыв и возражения — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-kak-osporit-odnostoronniy-zachet.html",
+   "title": "Проверочный лист. Как оспорить односторонний зачёт контрагента — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-kak-poluchit-vyplatu-po-nezavisimoy-garantii.html",
+   "title": "Проверочный лист. Как получить выплату по независимой гарантии — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-kak-snizit-sudebnye-raskhody-na-predstavitelya.html",
+   "title": "Проверочный лист. С другой стороны требуют расходы на юриста: как ответчику возражать — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-kak-vzyskat-dolg-posle-reorganizacii.html",
+   "title": "Проверочный лист. Как взыскать долг с ООО после реорганизации — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-kak-vzyskat-dolg-s-poruchitelya-ooo.html",
+   "title": "Проверочный лист. Как взыскать долг с поручителя ООО — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-kak-vzyskat-dolg-s-valyutnoy-ogovorkoy.html",
+   "title": "Проверочный лист. Как взыскать долг по договору с валютной оговоркой — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-kreditor-pri-dobrovolnoy-likvidatsii-ooo.html",
+   "title": "Проверочный лист. Должник добровольно ликвидируется: как кредитору заявить требование — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-obespechenie-iska.html",
+   "title": "Проверочный лист. Должник выводит активы: что обосновать в заявлении об обеспечении иска — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-obrashchenie-vzyskaniya-na-debitorku.html",
+   "title": "Проверочный лист. Пристав обращает взыскание на дебиторку должника: что проверить взыскателю — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-oplata-posle-ustupki-faktoru.html",
+   "title": "Проверочный лист. Покупатель заплатил поставщику после уступки фактору: как проверить долг — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-otmena-obespechitelnyh-mer-arbitrazh.html",
+   "title": "Проверочный лист. Как ответчику добиться отмены обеспечительных мер арбитражного суда — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-otsrochka-rassrochka.html",
+   "title": "Проверочный лист. Должник просит рассрочку: как компании оценить соглашение о погашении — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-podryad.html",
+   "title": "Проверочный лист. Заказчик не оплатил работы по договору подряда: что проверить подрядчику — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-postavka.html",
+   "title": "Проверочный лист. Покупатель не платит за поставленный товар: как подтвердить долг — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-povorot-ispolneniya-resheniya-arbitrazha.html",
+   "title": "Проверочный лист. Решение арбитража отменили после оплаты: как вернуть деньги — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-procenty-395.html",
+   "title": "Проверочный лист. Проценты по статье 395: расчёт требования компании и спор с должником — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-sudebnaya-neustoyka-za-neispolnenie-resheniya.html",
+   "title": "Проверочный лист. Контрагент не исполняет решение суда: когда просить судебную неустойку — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-uslugi.html",
+   "title": "Проверочный лист. Исполнитель оказал услуги, заказчик не платит: чем подтвердить исполнение — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-ustupka-trebovaniya.html",
+   "title": "Проверочный лист. Компания уступает долг: что проверить в требовании и документах — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-vozrazhenie-protiv-isklyucheniya-dolzhnika-iz-egryul.html",
+   "title": "Проверочный лист. ФНС собирается исключить должника из ЕГРЮЛ: как кредитору подать возражение — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-vozvrat-gosposhliny-mirovoe-soglashenie-arbitrazh.html",
+   "title": "Проверочный лист. Мировое соглашение в арбитраже: как вернуть часть госпошлины — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-dolgi-biznesa-zamena-vzyskatelya-posle-ustupki.html",
+   "title": "Проверочный лист. Купили долг после решения суда: как заменить взыскателя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-blokirovka-scheta.html",
+   "title": "Проверочный лист. ФНС приостановила операции по счету: что делать компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-deklaratsiya-nepredstavlena.html",
+   "title": "Проверочный лист. ФНС признала декларацию непредставленной: действия компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-dopolnitelnye-meropriyatiya-vozrazheniya.html",
+   "title": "Проверочный лист. ФНС провела дополнительные мероприятия: как возразить на дополнение к акту — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-dopros.html",
+   "title": "Проверочный лист. Руководителя вызвали в налоговую на допрос: документы и подготовка — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-droblenie-biznesa.html",
+   "title": "Проверочный лист. Претензии к дроблению бизнеса: что проверить собственнику — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-kak-ispravit-transportnyy-nalog-organizacii.html",
+   "title": "Проверочный лист. Как исправить ошибочный транспортный налог организации — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-kak-osporit-otkaz-vozmeshchenie-nds.html",
+   "title": "Проверочный лист. Как оспорить отказ в возмещении НДС — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-kak-poluchit-rassrochku-uplaty-nalogov.html",
+   "title": "Проверочный лист. Как получить рассрочку уплаты налогов для ООО — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-kak-vernut-polozhitelnoe-saldo-ens.html",
+   "title": "Проверочный лист. Как вернуть положительное сальдо ЕНС организации — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-kak-vosstanovit-utrachennye-pervichnye-dokumenty.html",
+   "title": "Проверочный лист. Как восстановить утраченные первичные документы расходов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-komissiya-fns-poyasneniya.html",
+   "title": "Проверочный лист. Компанию вызвали на комиссию ФНС: что проверить до встречи — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-kontragenty-54-1.html",
+   "title": "Проверочный лист. ФНС оспаривает операции с контрагентом: документы по статье 54.1 — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-nalogovyy-spor-v-sude.html",
+   "title": "Проверочный лист. Налоговый спор дошёл до арбитража: что подготовить компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-ndfl-vznosy.html",
+   "title": "Проверочный лист. ФНС доначисляет взносы: что проверить в выплатах и документах компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-nds-razryvy.html",
+   "title": "Проверочный лист. ФНС требует пояснения по НДС: как проверить расхождения — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-obespechitelnye-mery-zapret-otchuzhdeniya.html",
+   "title": "Проверочный лист. ФНС запретила отчуждать имущество после проверки: как оспорить меру — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-predproverochnyy-analiz.html",
+   "title": "Проверочный лист. Предпроверочный анализ ФНС: что компания может проверить заранее — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-vyezdnaya-proverka.html",
+   "title": "Проверочный лист. Выездная налоговая проверка: как компании работать с документами инспекции — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-vzyskanie-nedoimki.html",
+   "title": "Проверочный лист. ФНС взыскивает недоимку: как проверить основание и расчёт — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-nalogi-zhaloba-na-reshenie.html",
+   "title": "Проверочный лист. Компания обжалует решение ФНС: что войдёт в жалобу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-cookie-analitika.html",
+   "title": "Проверочный лист. Cookie и аналитика на сайте компании: правовая проверка настроек — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-crm.html",
+   "title": "Проверочный лист. Данные клиентов в CRM: доступ, цели и подрядчики — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-dannye-klientov-kurerskoy-sluzhbe.html",
+   "title": "Проверочный лист. Передача данных клиента курьерской службе: что проверить продавцу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-dannye-rabotnikov-zarplatnyy-proekt.html",
+   "title": "Проверочный лист. Зарплатный проект: когда можно передать данные работников банку — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-dannye-rabotnikov.html",
+   "title": "Проверочный лист. Персональные данные сотрудников: что проверить работодателю — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-dannye-soiskateley.html",
+   "title": "Проверочный лист. Персональные данные соискателей: как работодателю работать с резюме — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-kak-naznachit-otvetstvennogo-za-personalnye-dannye.html",
+   "title": "Проверочный лист. Как назначить ответственного за персональные данные — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-kak-obrabatyvat-medicinskie-zaklyucheniya-rabotnikov.html",
+   "title": "Проверочный лист. Как работать с медицинскими заключениями работников — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-kak-otvetit-policii-na-zapros-dannyh-klientov.html",
+   "title": "Проверочный лист. Как ответить полиции на запрос персональных данных клиентов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-kak-peredat-bazu-klientov-drugomu-ooo.html",
+   "title": "Проверочный лист. Как передать базу клиентов другому ООО при сделке — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-kak-udalit-dannye-iz-rezervnyh-kopiy.html",
+   "title": "Проверочный лист. Как удалить персональные данные из резервных копий — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-kak-vvesti-biometricheskiy-propusk.html",
+   "title": "Проверочный лист. Как ввести биометрический пропуск в офис — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-kakie-dannye-personalnye.html",
+   "title": "Проверочный лист. Какие сведения компания должна учитывать как персональные данные — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-lokalizatsiya.html",
+   "title": "Проверочный лист. База клиентов и зарубежные сервисы: что проверить по локализации — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-proverka-rkn.html",
+   "title": "Проверочный лист. Роскомнадзор проверяет компанию: как работать с запросом и доказательствами — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-reklamnye-zvonki-i-sms.html",
+   "title": "Проверочный лист. Рекламные звонки и SMS: как компании проверить согласие адресата — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-shtrafy.html",
+   "title": "Проверочный лист. Компании грозит штраф за персональные данные: что оценить по составу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-soglasie-na-rasprostranenie.html",
+   "title": "Проверочный лист. Компания публикует сведения о сотрудниках: когда нужно отдельное согласие — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-sroki-hraneniya.html",
+   "title": "Проверочный лист. Сколько хранить данные клиентов и работников: как компании задать сроки — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-transgranichnaya-peredacha.html",
+   "title": "Проверочный лист. Компания передаёт данные за рубеж: как проверить процесс — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-videonablyudenie-v-ofise.html",
+   "title": "Проверочный лист. Видеонаблюдение в офисе: как работодателю установить камеры — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-vnutrenniy-kontrol.html",
+   "title": "Проверочный лист. Внутренний контроль персональных данных: как компании фиксировать нарушения — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-zapis-zvonkov-klientov.html",
+   "title": "Проверочный лист. Запись звонков клиентов: что проверить компании до включения телефонии — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-personalnye-dannye-zapros-subekta.html",
+   "title": "Проверочный лист. Запрос субъекта персональных данных: как компании проверить запрос и ответить — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-audiozapis-na-rabochem-meste.html",
+   "title": "Проверочный лист. Аудиозапись на рабочем месте: что проверить работодателю — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-beremennaya-nochnaya-smena.html",
+   "title": "Проверочный лист. Беременная сотрудница работает в ночную смену: как изменить график — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-grafik-smennosti-uvedomlenie.html",
+   "title": "Проверочный лист. График сменности: как работодателю утвердить и довести до работников — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-isk-rabotnika.html",
+   "title": "Проверочный лист. Работник подал иск к компании: что проверить после получения судебных документов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-izmenenie-usloviy.html",
+   "title": "Проверочный лист. Меняются условия труда: какие основания и документы нужны компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kadrovyy-audit-svoimi-silami.html",
+   "title": "Проверочный лист. Кадровый аудит своими силами: как выбрать документы и зафиксировать нарушения — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-oformit-prostoy-po-vine-rabotodatelya.html",
+   "title": "Проверочный лист. Как оформить простой по вине работодателя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-oformit-sovmeshchenie-dolzhnostey.html",
+   "title": "Проверочный лист. Как оформить совмещение должностей работнику — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-otkazat-kandidatu-v-prieme.html",
+   "title": "Проверочный лист. Как обосновать отказ кандидату после оценки — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-otstranit-rabotnika-ot-raboty.html",
+   "title": "Проверочный лист. Как правильно отстранить работника от работы — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-proverit-rashody-na-komandirovku.html",
+   "title": "Проверочный лист. Как работодателю проверить и возместить расходы на командировку — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-provesti-attestaciyu-rabotnikov.html",
+   "title": "Проверочный лист. Как провести аттестацию работников на соответствие должности — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-provesti-sluzhebnoe-rassledovanie.html",
+   "title": "Проверочный лист. Как провести служебное расследование в компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-vozvrat-rashodov-na-obuchenie.html",
+   "title": "Проверочный лист. Как оформить обучение работника и проверить возврат расходов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-vremenno-perevesti-rabotnika.html",
+   "title": "Проверочный лист. Как временно перевести работника на другую работу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kak-vydat-rabotniku-kopii-dokumentov.html",
+   "title": "Проверочный лист. Как выдать работнику копии документов по запросу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-kontrol-korporativnoy-pochty.html",
+   "title": "Проверочный лист. Можно ли работодателю читать корпоративную почту сотрудника — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-lokalnye-akty.html",
+   "title": "Проверочный лист. Локальные акты компании: что закреплять и как знакомить работников — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-nepolnoe-vremya-po-prosbe-rabotnika.html",
+   "title": "Проверочный лист. Работник просит неполное рабочее время: когда работодатель обязан согласиться — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-neschastnyy-sluchay-na-rabote-pervye-deystviya.html",
+   "title": "Проверочный лист. Работник получил травму на работе: первые действия работодателя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-opyanenie-na-rabote-otstranenie.html",
+   "title": "Проверочный лист. Работник появился на работе с признаками опьянения: действия работодателя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-otpusk-bez-sohraneniya-zarplaty.html",
+   "title": "Проверочный лист. Отпуск за свой счёт: когда работодатель обязан его предоставить — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-otpusk-generalnogo-direktora.html",
+   "title": "Проверочный лист. Отпуск генерального директора: кто подписывает документы и как передать полномочия — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-otpuska.html",
+   "title": "Проверочный лист. Отпуска работников: график, перенос и решения работодателя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-predpisanie-git.html",
+   "title": "Проверочный лист. Компания не согласна с предписанием ГИТ: что проверить перед жалобой — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-priem-inostrantsa-po-patentu.html",
+   "title": "Проверочный лист. Приём иностранного работника по патенту: что проверить работодателю — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-priem-na-rabotu.html",
+   "title": "Проверочный лист. Прием сотрудника: какие документы и ограничения проверить работодателю — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-progul.html",
+   "title": "Проверочный лист. Увольнение за прогул: что должен подтвердить работодатель — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-rabota-v-vyhodnoy-oformlenie-oplata.html",
+   "title": "Проверочный лист. Работа в выходной день: как работодателю привлечь сотрудника и оплатить выход — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-rabotnik-priostanovil-rabotu-zaderzhka-zarplaty.html",
+   "title": "Проверочный лист. Работник приостановил работу из-за задержки зарплаты: что делать работодателю — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-raschetnyy-listok-vydacha.html",
+   "title": "Проверочный лист. Расчётный листок работника: что указать и как организовать выдачу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-rezhim-kommercheskoy-tayny.html",
+   "title": "Проверочный лист. Как ввести режим коммерческой тайны в компании — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-soglashenie-storon.html",
+   "title": "Проверочный лист. Увольнение по соглашению: как работодателю согласовать условия — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-sokrashchenie.html",
+   "title": "Проверочный лист. Сокращение штата: документы и решения работодателя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-sotrudnik-ne-vernul-noutbuk.html",
+   "title": "Проверочный лист. Работник не вернул ноутбук после увольнения: как компании вернуть имущество — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-sverhurochnaya-rabota-oformlenie-oplata.html",
+   "title": "Проверочный лист. Сверхурочная работа в 2026 году: как работодателю оформить и оплатить переработку — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-uchebnyy-otpusk-spravka-vyzov.html",
+   "title": "Проверочный лист. Сотрудник принёс справку-вызов: как работодателю оформить учебный отпуск — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-udalenka.html",
+   "title": "Проверочный лист. Перевод на дистанционную работу: решения и документы работодателя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-uvolnenie-sovmestitelya-priem-osnovnogo.html",
+   "title": "Проверочный лист. Как уволить совместителя при приёме основного работника — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-vosstanovlenie-po-resheniyu-suda.html",
+   "title": "Проверочный лист. Суд восстановил работника: действия работодателя и исполнение — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-vyplaty-pri-sokrashchenii.html",
+   "title": "Проверочный лист. Расчёт при сокращении: какие выплаты должен проверить работодатель — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-zarplata-premii.html",
+   "title": "Проверочный лист. Удержание из зарплаты: что работодателю разрешено и чем подтвердить основание — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-zarplata-umershego-rabotnika.html",
+   "title": "Проверочный лист. Кому работодатель выплачивает зарплату умершего работника — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/check-rabotodatelu-zhaloba-rabotnika.html",
+   "title": "Проверочный лист. Работник пожаловался в ГИТ: как компании подготовить ответ — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/debits-1.html",
+   "title": "Долг погашен, но удержания продолжаются — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/debits-2.html",
+   "title": "Как проверить исполнительский сбор после оплаты долга — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/debits.html",
+   "title": "Деньги удержали дважды — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/enforcement-1.html",
+   "title": "Как взыскателю ознакомиться с материалами у пристава — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/enforcement-2.html",
+   "title": "Что делать взыскателю после окончания производства без взыскания — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/enforcement.html",
+   "title": "Решение есть, но деньги не поступили — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/flat-1.html",
+   "title": "Застройщик задерживает передачу квартиры — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/flat-2.html",
+   "title": "В квартире долго нет горячей воды: как потребовать перерасчёт — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/flat.html",
+   "title": "В новой квартире обнаружены дефекты — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/goods-1.html",
+   "title": "Как обменять качественный товар из обычного магазина — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/goods-2.html",
+   "title": "Как отказаться от качественного товара, заказанного дистанционно — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/goods.html",
+   "title": "Покупка оказалась с недостатком — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/interest-1.html",
+   "title": "Проценты по займу: проверить плату за пользование деньгами — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/interest-2.html",
+   "title": "Как возразить против начисленных процентов за просрочку — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/interest.html",
+   "title": "Нужно проверить расчёт процентов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/loan-1.html",
+   "title": "Как вернуть заем досрочно — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/loan-2.html",
+   "title": "Расписка есть, но деньги передали не полностью — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/loan.html",
+   "title": "Деньги по расписке не вернули — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/minimum-1.html",
+   "title": "Списали социальную выплату: как подтвердить её назначение — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/minimum-2.html",
+   "title": "Как проверить удержания из зарплаты по исполнительному документу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/minimum.html",
+   "title": "После удержаний не хватает на жизнь — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/order-1.html",
+   "title": "Как вернуть деньги после отмены судебного приказа — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/order-2.html",
+   "title": "После отмены приказа взыскатель подал иск — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/order.html",
+   "title": "О приказе стало известно из банковской выписки — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html",
+   "title": "1 000 вопросов и ответов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/repair-1.html",
+   "title": "Подрядчик задерживает ремонт квартиры — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/repair-2.html",
+   "title": "Как отказаться от ремонта, если планы изменились — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/repair.html",
+   "title": "Подрядчик плохо сделал ремонт — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/research.html",
+   "title": "Исследования судебной статистики — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/statistics-disputes.html",
+   "title": "Потребительские споры в районных судах: что изменилось за год — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/guides/statistics-orders.html",
+   "title": "Судебные приказы у мировых судей: структура и изменения за 2023–2024 годы — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/",
+   "title": "100 бланков документов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/01-kopiya-prikaza.html",
+   "title": "Запрос копии судебного приказа — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/02-vozrazheniya.html",
+   "title": "Возражения на судебный приказ — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/03-vosstanovlenie-sroka.html",
+   "title": "Ходатайство о восстановлении срока — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/04-prozhitochnyy-minimum.html",
+   "title": "Заявление о сохранении прожиточного минимума — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/05-vozvrat-izlishnego.html",
+   "title": "Заявление о возврате излишне взысканного — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/06-akt-nedostatkov.html",
+   "title": "Акт осмотра и фиксации недостатков — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/07-pretenziya-zastroyshchiku.html",
+   "title": "Претензия застройщику о недостатках — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/08-pretenziya-podryadchiku.html",
+   "title": "Претензия подрядчику по качеству ремонта — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/09-vozvrat-tovara.html",
+   "title": "Требование о возврате денег за товар с недостатком — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/10-opis-prilozheniy.html",
+   "title": "Опись приложений — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/11-trebovanie-po-raspiske.html",
+   "title": "Требование о возврате займа по расписке — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/12-pretenziya-ooo.html",
+   "title": "Досудебная претензия организации — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/13-akt-sverki.html",
+   "title": "Акт сверки взаимных расчетов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/14-chastichnye-oplaty.html",
+   "title": "Таблица частичных оплат — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/15-raschet-protsentov.html",
+   "title": "Приложение с расчетом процентов по статье 395 ГК РФ — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-016.html",
+   "title": "Заявление об ознакомлении с гражданским делом — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-017.html",
+   "title": "Ходатайство об отложении судебного заседания — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-018.html",
+   "title": "Ходатайство об участии по видеосвязи — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-019.html",
+   "title": "Ходатайство об истребовании доказательства — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-020.html",
+   "title": "Ходатайство о приобщении письменных доказательств — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-021.html",
+   "title": "Заявление о выдаче копии судебного решения — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-022.html",
+   "title": "Заявление об исправлении описки в судебном акте — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-023.html",
+   "title": "Ходатайство о вызове свидетеля — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-024.html",
+   "title": "Ходатайство о назначении экспертизы — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-025.html",
+   "title": "Письменные пояснения по обстоятельствам дела — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-026.html",
+   "title": "Заявление взыскателя об ознакомлении с исполнительным производством — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-027.html",
+   "title": "Запрос должника о движении денег у пристава — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-028.html",
+   "title": "Ходатайство взыскателя о запросе сведений об имуществе — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-029.html",
+   "title": "Сообщение приставу о смене банковских реквизитов взыскателя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-030.html",
+   "title": "Заявление о направлении копии постановления пристава — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-031.html",
+   "title": "Ходатайство о проверке расчета задолженности в производстве — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-032.html",
+   "title": "Обращение о снятии ограничения после исполнения — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-033.html",
+   "title": "Ходатайство о приобщении платежного документа — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-034.html",
+   "title": "Запрос о статусе исполнительного документа — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-035.html",
+   "title": "Сообщение о нескольких производствах по одному обязательству — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-036.html",
+   "title": "Письмо о переносе срока оплаты поставки — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-037.html",
+   "title": "Запрос копий закрывающих документов по поставке — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-038.html",
+   "title": "Претензия о недопоставке товара — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-039.html",
+   "title": "Уведомление о несогласованной замене товара — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-040.html",
+   "title": "Письмо о расхождении цены в счете и договоре — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-041.html",
+   "title": "Запрос подтверждения полномочий подписанта — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-042.html",
+   "title": "Уведомление об изменении контактного адреса по договору — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-043.html",
+   "title": "Ответ на претензию о просрочке оплаты — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-044.html",
+   "title": "Письмо о согласовании графика погашения долга — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-045.html",
+   "title": "Уведомление о зачете встречных требований — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-046.html",
+   "title": "Запрос детализации выставленной неустойки — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-047.html",
+   "title": "Письмо о передаче оплаты третьим лицом — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-048.html",
+   "title": "Запрос документов о качестве поставленного товара — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-049.html",
+   "title": "Уведомление о готовности принять товар — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-050.html",
+   "title": "Письмо о возврате ошибочного платежа — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-051.html",
+   "title": "Заявление о гарантийном ремонте товара — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-052.html",
+   "title": "Требование о замене товара с недостатком — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-053.html",
+   "title": "Обращение о возврате предоплаты за недоставленный товар — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-054.html",
+   "title": "Заявление об отказе от дистанционного заказа — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-055.html",
+   "title": "Запрос информации о ходе ремонта товара — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-056.html",
+   "title": "Обращение о предоставлении акта проверки качества — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-057.html",
+   "title": "Требование о возврате денежных средств за отмененную услугу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-058.html",
+   "title": "Возражение на платный ремонт в период гарантии — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-059.html",
+   "title": "Письмо о несогласии с результатом проверки товара — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-060.html",
+   "title": "Обращение о возврате оплаты за неполный заказ — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-061.html",
+   "title": "Запрос документации по передаче квартиры — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-062.html",
+   "title": "Уведомление застройщика о готовности к осмотру — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-063.html",
+   "title": "Запрос о сроке передачи квартиры — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-064.html",
+   "title": "Обращение в управляющую организацию о протечке — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-065.html",
+   "title": "Заявление о составлении акта о некачественной коммунальной услуге — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-066.html",
+   "title": "Запрос расшифровки начислений за коммунальные услуги — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-067.html",
+   "title": "Заявление о перерасчете платы за коммунальную услугу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-068.html",
+   "title": "Заявление о проверке показаний индивидуального счетчика — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-069.html",
+   "title": "Запрос сведений о выполнении заявки на устранение дефекта — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-070.html",
+   "title": "Уведомление о повторном проявлении недостатка квартиры — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-071.html",
+   "title": "Требование о согласовании нового срока ремонта — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-072.html",
+   "title": "Запрос сметы дополнительных работ — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-073.html",
+   "title": "Уведомление о несогласии с дополнительными работами — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-074.html",
+   "title": "Запрос подтверждения расходов исполнителя — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-075.html",
+   "title": "Уведомление об отказе от продолжения ремонта — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-076.html",
+   "title": "Письмо о передаче материалов подрядчику — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-077.html",
+   "title": "Запрос возврата неиспользованных материалов — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-078.html",
+   "title": "Замечания к акту приемки ремонтных работ — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-079.html",
+   "title": "Запрос даты осмотра недостатков подрядчиком — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-080.html",
+   "title": "Уведомление о предоставлении доступа к объекту — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-081.html",
+   "title": "Уведомление заемщика о частичном платеже — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-082.html",
+   "title": "Запрос расчета полной задолженности по займу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-083.html",
+   "title": "Предложение о согласовании возврата займа частями — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-084.html",
+   "title": "Запрос подтверждения полного погашения займа — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-085.html",
+   "title": "Возражение на расчет долга по расписке — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-086.html",
+   "title": "Письмо о назначении платежа по займу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-087.html",
+   "title": "Расписка о получении частичного возврата займа — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-088.html",
+   "title": "Запрос банковской выписки для подтверждения перевода — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-089.html",
+   "title": "Согласование графика общения с ребенком — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-090.html",
+   "title": "Запрос документов для оформления наследства — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-091.html",
+   "title": "Запрос копий документов, связанных с работой — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-092.html",
+   "title": "Обращение о проверке расчета заработной платы — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-093.html",
+   "title": "Реестр документов по судебному делу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-094.html",
+   "title": "Календарь процессуальных событий — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-095.html",
+   "title": "Журнал заявок о недостатках квартиры — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-096.html",
+   "title": "Сводная таблица обращений к приставу — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-097.html",
+   "title": "Таблица сравнения условий договора и фактического исполнения — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-098.html",
+   "title": "Реестр обнаруженных дефектов товара — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-099.html",
+   "title": "Ведомость материалов для ремонта — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/templates/document-100.html",
+   "title": "Таблица проверки процентов по периодам — ЮК «Центурион»"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/balance.html",
+   "title": "Остаток основного долга · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/contract-penalty.html",
+   "title": "Договорная неустойка · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/court-fees.html",
+   "title": "Судебная госпошлина · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/alimony.html",
+   "title": "Алименты в долях от дохода · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/consumer-goods.html",
+   "title": "Неустойка за нарушение требований по товару · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/consumer-prepay.html",
+   "title": "Неустойка за задержку предоплаченного товара · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/consumer-work.html",
+   "title": "Неустойка за просрочку работы или услуги · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/court-costs.html",
+   "title": "Пропорциональное распределение судебных расходов · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/ddu.html",
+   "title": "Неустойка по ДДУ по заданным параметрам · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/enforcement-fee.html",
+   "title": "Исполнительский сбор по параметрам постановления · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/gpk-days.html",
+   "title": "Процессуальный срок в днях по заданному календарю · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/indexation.html",
+   "title": "Индексация по введённым индексам · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/inheritance.html",
+   "title": "Равные наследственные доли · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/osago.html",
+   "title": "Неустойка ОСАГО по выбранному основанию · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/spouses.html",
+   "title": "Раздел имущества и компенсация супругу · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/vacation.html",
+   "title": "Компенсация неиспользованного отпуска · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/wage-delay.html",
+   "title": "Компенсация за задержку зарплаты · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/extra/withholding.html",
+   "title": "Удержание из дохода с сохранением суммы · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/interest.html",
+   "title": "Проценты по статье 395 ГК РФ · Центурион"
+  },
+  {
+   "url": "https://lkskanat-bit.github.io/centurion-legal-library/tools/reconciliation.html",
+   "title": "Сверка списаний · Центурион"
+  }
+ ]
 }

@@ -2,19 +2,19 @@
 
 [Юридическая компания «Центурион»](https://centurionlaw.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library) · Челябинск, Россия
 
-[Руководства](https://lkskanat-bit.github.io/centurion-legal-library/guides/) · [Выбор документа](https://lkskanat-bit.github.io/centurion-legal-library/templates/) · [Ответы на вопросы](https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html) · [О проекте](https://lkskanat-bit.github.io/centurion-legal-library/guides/about.html)
+[150 руководств](https://lkskanat-bit.github.io/centurion-legal-library/guides/) · [100 документов](https://lkskanat-bit.github.io/centurion-legal-library/templates/) · [20 калькуляторов](https://lkskanat-bit.github.io/centurion-legal-library/) · [1 000 вопросов](https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html) · [Исследования](https://lkskanat-bit.github.io/centurion-legal-library/guides/research.html)
 
 **[Открыть калькуляторы онлайн](https://lkskanat-bit.github.io/centurion-legal-library/)**
 
 [Договорная неустойка](https://lkskanat-bit.github.io/centurion-legal-library/tools/contract-penalty.html) · [Судебная госпошлина](https://lkskanat-bit.github.io/centurion-legal-library/tools/court-fees.html) · [Проценты по ст. 395 ГК РФ](https://lkskanat-bit.github.io/centurion-legal-library/tools/interest.html) · [Остаток основного долга](https://lkskanat-bit.github.io/centurion-legal-library/tools/balance.html) · [Сверка списаний](https://lkskanat-bit.github.io/centurion-legal-library/tools/reconciliation.html)
 
-Выпуск 1.7 · 20 декабря 2026 года
+Выпуск 1.8 · 20 декабря 2026 года
 
 Выберите ситуацию. Каждое руководство можно читать отдельно. Внутри вы найдёте порядок действий, учебный пример и ссылки на правовые основания.
 
-[15 форм с примерами](templates/README.md) · [5 калькуляторов](tools/README.md) · [Ещё 160 материалов на сайтах компании](guides/README.md)
+[15 исходных форм в Markdown](templates/README.md) · [20 калькуляторов](tools/README.md) · [Ещё 160 материалов на сайтах компании](guides/README.md)
 
-## 30 практических руководств
+## 30 руководств в Markdown и [полный каталог из 150 руководств](https://lkskanat-bit.github.io/centurion-legal-library/guides/)
 
 ### Судебный приказ
 
@@ -87,3 +87,5 @@
 Информация носит справочный характер. Для конкретного дела проверьте обстоятельства и действующие нормы. Не публикуйте в Issues документы, номера дел, адреса, банковские реквизиты и другие персональные данные. Для замечания достаточно названия материала и описания ошибки.
 
 [Юридическая компания «Центурион»](https://centurionlaw.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library) · [Практика для бизнеса](https://centurionlegal.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library)
+
+[Каталог JSON](catalog.json) · [Ответы и источники JSON](questions.json)

@@ -2,6 +2,8 @@
 
 [Юридическая компания «Центурион»](https://centurionlaw.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library) · Челябинск, Россия
 
+[150 руководств](https://lkskanat-bit.github.io/centurion-legal-library/guides/) · [100 документов](https://lkskanat-bit.github.io/centurion-legal-library/templates/) · [20 калькуляторов](https://lkskanat-bit.github.io/centurion-legal-library/) · [1 000 вопросов](https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html) · [Исследования](https://lkskanat-bit.github.io/centurion-legal-library/guides/research.html)
+
 15 редактируемых форм для ситуаций в России: судебный приказ и взыскание, дефекты жилья и ремонта, покупка товара и денежные обязательства. Дата проверки источников: 20 декабря 2026 года.
 
 Каждый каталог содержит пустую форму, объяснение полей и короткий учебный пример. Перед отправкой проверьте действующую редакцию закона, применимость формы, адресата, сроки и документы по своему делу. Пример не является готовым документом.
