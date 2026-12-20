@@ -1,6 +1,8 @@
 # Деньги по расписке не вернули
 
-[В библиотеку](../README.md) · Россия · 20.12.2026
+[Юридическая компания «Центурион»](https://centurionlaw.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library) · Челябинск, Россия
+
+[В библиотеку](../README.md) · 20.12.2026
 
 ## 1. Проверить передачу денег
 
