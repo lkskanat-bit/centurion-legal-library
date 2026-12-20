@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Судебная госпошлина · Центурион</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182b3c;background:#f4f6f7;font:16px/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:clamp(14px,3vw,32px)}h1{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:5px 0 22px}
+small,footer{font-size:14px;color:#526373}section{display:grid;grid-template-columns:1.12fr 1fr;gap:16px}
+form,article{min-width:0;background:white;border-radius:16px;padding:clamp(16px,3vw,26px);border:1px solid #dae1e6}
+label{display:block;font-weight:600;margin-bottom:16px}select,input,button,textarea{font:inherit;color:inherit;width:100%;padding:11px;border:1px solid #aebeca;border-radius:8px;background:white;margin-top:5px;font-weight:400}
+input,select{min-height:48px}button{cursor:pointer;width:auto;font-weight:600;padding:10px 15px}article{background:#122f40;color:white;overflow-wrap:anywhere}article button{background:#caf0df;color:#123629;border:0}output{display:block;font-weight:700;font-size:clamp(26px,4vw,40px);margin:8px 0;color:#b8f1d7}
+#detail{white-space:pre-line}#basis{color:#d3dfe7;font-size:14px}#msg{font-size:14px}textarea{color:#123}a{color:#175076}footer{margin-top:20px}button:disabled{opacity:.55;cursor:default}
+@media(max-width:680px){section{grid-template-columns:1fr}label{margin-bottom:10px}}@media print{button,textarea,#msg{display:none}article,output,#basis{color:black;background:white}section{display:block}}
+</style>
+<main><small>Центурион · Российская Федерация</small><h1>Судебная госпошлина</h1>
+<section><form autocomplete="off">
+<label>Суд<select id="court"><option>Общая юрисдикция и мировые судьи</option><option>Арбитражный суд</option></select></label>
+<label>Обращение<select id="kind"></select></label>
+<label id="who">Заявитель<select id="party"><option>Физическое лицо</option><option>Организация</option></select></label>
+<label id="price">Цена иска или требования, ₽<input id="amount" inputmode="decimal" placeholder="Например, 350 000,50"></label>
+<label id="relief">Льгота<select id="benefit"><option>Без льготы</option><option>Пункт 3 ст. 333.36 НК РФ</option></select></label>
+<small id="hint"></small><div><button type="reset">Сбросить</button></div></form>
+<article aria-live="polite"><div>Расчётная сумма</div><output id="total">—</output><p id="detail"></p><p id="basis"></p><button id="copy" disabled>Скопировать расчёт</button><p id="msg"></p><textarea id="manual" rows="7" readonly hidden aria-label="Текст расчёта"></textarea></article></section>
+<footer>Ставки сверены 20.12.2026 для обращений после 08.09.2024. Расчёт для одного заявителя и одного требования. Отдельно проверьте льготы, зачёт ранее уплаченных сумм, специальные правила и реквизиты суда. По умолчанию льготы не применяются. Сумма округляется один раз до копеек.
+<p>НК РФ · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/1cfcdcc5936cbfc3ea52f964201a1bb6002be313/">ст. 333.19</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/fd44625defd599290366d418d3be13d277f1515d/">ст. 333.21</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/61fdaaad02ecf7772dc9e0331d21c7ddc3323d4f/">ст. 333.36</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_522783/">Пленум ВС РФ № 39</a></p></footer></main>
+<script>
+'use strict';
+// Нижняя граница в рублях, база в рублях, ставка в сотых долях процента.
+const scales=[
+ [[0,4000,0],[100000,4000,300],[300000,10000,250],[500000,15000,200],[1000000,25000,100],[3000000,45000,70],[8000000,80000,35],[24000000,136000,30],[50000000,214000,20],[100000000,314000,15]],
+ [[0,10000,0],[100000,10000,500],[1000000,55000,300],[10000000,325000,100],[50000000,725000,50]]
+];
+const kinds={
+ claim:['Имущественный иск с оценкой',[1],[1]],
+ order:['Судебный приказ по денежному долгу',[2],[3]],
+ non:['Неимущественный иск или без оценки',[3,3000,20000],[4,15000,50000]],
+ divorce:['Расторжение брака в суде',[5,5000]],
+ special:['Особое производство',[8,3000]],
+ facts:['Установление юридических фактов',null,[10,30000]],
+ debtor:['Собственное банкротство должника',null,[8,0]],
+ creditor:['Банкротство по заявлению кредитора',null,[8,10000,100000]],
+ successor:['Правопреемство, кроме универсального',[9,2000,15000],[12,5000,25000]],
+ duplicate:['Дубликат исполнительного листа',[12,1500],[15,10000]],
+ instalment:['Отсрочка или рассрочка исполнения',[13,3000],[15,10000]],
+ review:['Новые или вновь открывшиеся обстоятельства',[14,10000],[16,30000]],
+ secure:['Обеспечение иска',[15,10000],[17,30000]],
+ appeal:['Апелляция',[19,3000,15000],[19,10000,30000]],
+ private:['Частная жалоба',[19,3000,15000]],
+ orderCass:['Кассация на судебный приказ',[19,3000,15000],[19,10000,30000]],
+ cass:['Кассация, кроме приказа и ВС РФ',[20,5000,20000],[20,20000,50000]],
+ supreme:['Кассация или надзор в ВС РФ',[21,7000,25000],[21,30000,80000]]
+};
+function parsePrice(s){
+ const m=/^([0-9]+|[0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+)(?:[.,]([0-9]{1,2}))?$/.exec(s.trim());
+ if(!m||m[1].length>40)throw Error('Введите положительную сумму в рублях, до двух знаков после запятой.');
+ const x=BigInt(m[1].replace(/\s/g,''))*100n+BigInt((m[2]||'').padEnd(2,'0'));
+ if(!x)throw Error('Сумма должна быть больше нуля.');
+ return x;
+}
+function rub(x){return (x/100n).toLocaleString('ru-RU')+(x%100n?','+String(x%100n).padStart(2,'0'):'')+' ₽'}
+function calculate(c,k,p,s,b){
+ const rule=kinds[k][c+1],article=c?'333.21':'333.19';
+ let basis='Подп. '+rule[0]+' п. 1 ст. '+article+' НК РФ';
+ if(rule.length>1)return {value:BigInt(rule[1+p]??rule[1])*100n,detail:k==='debtor'?'При подаче должником заявления о собственном банкротстве пошлина не взимается.':'Фиксированная ставка.',basis};
+ const x=parsePrice(s),order=k==='order',limit=c?750000n:500000n;
+ if(order&&x>limit*100n)throw Error('Сумма превышает предел для этого вида приказа — '+rub(limit*100n)+'. Проверьте исковой порядок.');
+ const [lo,base,rate]=scales[c].filter(row=>x>BigInt(row[0])*100n).pop();
+ const cap=c?10000000n:900000n;
+ let n=BigInt(base)*1000000n+(x-BigInt(lo)*100n)*BigInt(rate);
+ let detail='Сумма требования: '+rub(x)+'\n'+rub(BigInt(base)*100n)+(rate?' + '+String(rate/100).replace('.',',')+'% × ('+rub(x)+' − '+rub(BigInt(lo)*100n)+')':' при сумме до 100 000 ₽');
+ if(n>cap*1000000n){n=cap*1000000n;detail+='\nМаксимум: '+rub(cap*100n)}
+ if(order){
+  detail+='\n50% от пошлины по имущественному иску.';basis+=' и подп. 1 того же пункта';
+  if(c){detail+=' Минимум 8 000 ₽.';if(n<16000000000n)n=16000000000n}
+ }else if(!c&&b){
+  n=n>25000000000n?n-25000000000n:0n;detail+='\nЛьгота: вычет в пределах 25 000 ₽.';basis+=' · п. 3 ст. 333.36 НК РФ'
+ }
+ const d=order?20000n:10000n;
+ return {value:(n+d/2n)/d,detail,basis};
+}
+const $=id=>document.getElementById(id),court=$('court'),kind=$('kind'),form=document.querySelector('form');
+let report='';
+function fill(){
+ const prev=kind.value;kind.replaceChildren();
+ for(const [key,row] of Object.entries(kinds))if(row[court.selectedIndex+1])kind.add(new Option(row[0],key));
+ kind.value=kinds[prev]?.[court.selectedIndex+1]?prev:'claim';
+}
+function render(){
+ const c=court.selectedIndex,k=kind.value,rule=kinds[k][c+1];
+ $('who').hidden=rule.length!==3;$('price').hidden=rule.length!==1;$('relief').hidden=c!==0||k!=='claim';
+ $('hint').textContent=k==='order'?(c?'Только договорный денежный долг по п. 1 ст. 229.2 АПК РФ.':'Только денежные требования по ст. 121–122 ГПК РФ.'):'';
+ if(k==='secure')$('hint').textContent='Не для предварительной защиты авторских и смежных прав в интернете.';
+ if(!$('relief').hidden)$('hint').textContent='Вычет применяйте только при наличии права по п. 2 и 3 ст. 333.36 НК РФ, например по иску потребителя о защите его прав.';
+ $('msg').textContent='';$('manual').hidden=true;$('manual').value='';report='';
+ try{
+ const r=calculate(c,k,$('party').selectedIndex,$('amount').value,$('benefit').selectedIndex);
+ $('total').textContent=rub(r.value);$('detail').textContent=r.detail;$('basis').textContent=r.basis;
+ report=[court.selectedOptions[0].text,kinds[k][0],$('who').hidden?'':$('party').selectedOptions[0].text,r.detail,'Госпошлина: '+rub(r.value),r.basis,document.querySelectorAll('footer a')[c].href].filter(Boolean).join('\n');
+ }catch(e){$('total').textContent='—';$('basis').textContent='';$('detail').textContent=$('amount').value?e.message:'Введите цену требования для расчёта.'}
+ $('copy').disabled=!report;
+}
+form.oninput=e=>{if(e.target===court)fill();if([kind,court].includes(e.target))$('benefit').selectedIndex=0;render()};
+form.onsubmit=e=>e.preventDefault();
+form.onreset=()=>setTimeout(()=>{fill();kind.value='claim';render()},0);
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(report);$('msg').textContent='Расчёт скопирован.'}catch{const t=$('manual');t.hidden=false;t.value=report;t.select();$('msg').textContent='Скопируйте выделенный текст.'}};
+fill();render();
+</script></html>
