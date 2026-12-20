@@ -2,15 +2,17 @@
 
 [Юридическая компания «Центурион»](https://centurionlaw.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library) · Челябинск, Россия
 
+[Руководства](https://lkskanat-bit.github.io/centurion-legal-library/guides/) · [Выбор документа](https://lkskanat-bit.github.io/centurion-legal-library/templates/) · [Ответы на вопросы](https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html) · [О проекте](https://lkskanat-bit.github.io/centurion-legal-library/guides/about.html)
+
 **[Открыть калькуляторы онлайн](https://lkskanat-bit.github.io/centurion-legal-library/)**
 
-[Судебная госпошлина](https://lkskanat-bit.github.io/centurion-legal-library/tools/court-fees.html) · [Проценты по ст. 395 ГК РФ](https://lkskanat-bit.github.io/centurion-legal-library/tools/interest.html) · [Остаток основного долга](https://lkskanat-bit.github.io/centurion-legal-library/tools/balance.html) · [Сверка списаний](https://lkskanat-bit.github.io/centurion-legal-library/tools/reconciliation.html)
+[Договорная неустойка](https://lkskanat-bit.github.io/centurion-legal-library/tools/contract-penalty.html) · [Судебная госпошлина](https://lkskanat-bit.github.io/centurion-legal-library/tools/court-fees.html) · [Проценты по ст. 395 ГК РФ](https://lkskanat-bit.github.io/centurion-legal-library/tools/interest.html) · [Остаток основного долга](https://lkskanat-bit.github.io/centurion-legal-library/tools/balance.html) · [Сверка списаний](https://lkskanat-bit.github.io/centurion-legal-library/tools/reconciliation.html)
 
-Выпуск 1.6 · 20 декабря 2026 года
+Выпуск 1.7 · 20 декабря 2026 года
 
 Выберите ситуацию. Каждое руководство можно читать отдельно. Внутри вы найдёте порядок действий, учебный пример и ссылки на правовые основания.
 
-[15 форм с примерами](templates/README.md) · [4 калькулятора](tools/README.md) · [Ещё 160 материалов на сайтах компании](guides/README.md)
+[15 форм с примерами](templates/README.md) · [5 калькуляторов](tools/README.md) · [Ещё 160 материалов на сайтах компании](guides/README.md)
 
 ## 30 практических руководств
 

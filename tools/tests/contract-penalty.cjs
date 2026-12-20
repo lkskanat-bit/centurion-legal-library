@@ -1,0 +1,12 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const html=fs.readFileSync(path.join(__dirname,'../contract-penalty.html'),'utf8'),context=vm.createContext({});vm.runInContext(html.match(/<script id="engine">([\s\S]*?)<\/script>/)[1],context);const p=context.penalty;
+const base={amount:'100000',rate:'0,1',start:'2026-01-01',end:'2026-01-10'};
+test('10 inclusive days and exact daily percent',()=>{const r=p(base);assert.equal(r.days,10);assert.equal(r.total,100000n)});
+test('fixed ruble cap',()=>assert.equal(p({...base,capType:'rub',cap:'700'}).total,70000n));
+test('percentage cap',()=>assert.equal(p({...base,capType:'percent',cap:'0.5'}).total,50000n));
+test('zero cap is binding',()=>assert.equal(p({...base,capType:'rub',cap:'0'}).total,0n));
+test('round only at end of period',()=>assert.equal(p({...base,amount:'1'}).total,1n));
+test('round half kopeck up',()=>assert.equal(p({...base,amount:'1',rate:'0.5',end:base.start}).total,1n));
+test('leap year interval includes Feb 29',()=>assert.equal(p({...base,start:'2024-02-28',end:'2024-03-01'}).days,3));
+test('reject invalid dates and negative or malformed inputs',()=>{for(const o of [{start:'2026-02-30'},{start:'2026-02-01'},{amount:'-1'},{rate:'1e2'},{rate:'0.1234567'},{capType:'wrong'}])assert.throws(()=>p({...base,...o}))});
+test('large values remain exact',()=>assert.equal(p({...base,amount:'999999999999.99',rate:'0.1'}).total,99999999999999n/100n+1n));

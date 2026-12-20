@@ -2,13 +2,15 @@
 
 [Юридическая компания «Центурион»](https://centurionlaw.ru/?utm_source=github&utm_medium=referral&utm_campaign=legal_library) · Челябинск, Россия
 
+[Руководства](https://lkskanat-bit.github.io/centurion-legal-library/guides/) · [Выбор документа](https://lkskanat-bit.github.io/centurion-legal-library/templates/) · [Ответы на вопросы](https://lkskanat-bit.github.io/centurion-legal-library/guides/questions.html) · [О проекте](https://lkskanat-bit.github.io/centurion-legal-library/guides/about.html)
+
 **[Открыть калькуляторы онлайн](https://lkskanat-bit.github.io/centurion-legal-library/)**
 
-[Судебная госпошлина](https://lkskanat-bit.github.io/centurion-legal-library/tools/court-fees.html) · [Проценты по ст. 395 ГК РФ](https://lkskanat-bit.github.io/centurion-legal-library/tools/interest.html) · [Остаток основного долга](https://lkskanat-bit.github.io/centurion-legal-library/tools/balance.html) · [Сверка списаний](https://lkskanat-bit.github.io/centurion-legal-library/tools/reconciliation.html)
+[Договорная неустойка](https://lkskanat-bit.github.io/centurion-legal-library/tools/contract-penalty.html) · [Судебная госпошлина](https://lkskanat-bit.github.io/centurion-legal-library/tools/court-fees.html) · [Проценты по ст. 395 ГК РФ](https://lkskanat-bit.github.io/centurion-legal-library/tools/interest.html) · [Остаток основного долга](https://lkskanat-bit.github.io/centurion-legal-library/tools/balance.html) · [Сверка списаний](https://lkskanat-bit.github.io/centurion-legal-library/tools/reconciliation.html)
 
 Дата проверки: 20.12.2026.
 
-Четыре небольших инструмента для подготовки сверки. Они показывают арифметику по введённым данным; применимость правовой нормы и состав обязательства устанавливаются по документам. В учебных примерах по долгам и процентам сведения и ставки вымышлены.
+Пять инструментов для юридических расчётов. Они показывают арифметику по введённым данным; применимость правовой нормы и состав обязательства устанавливаются по документам. В учебных примерах по долгам и процентам сведения и ставки вымышлены.
 
 ## Запуск
 
@@ -92,3 +94,22 @@ node --test tests/*.cjs
 Проверяются високосный и обычный год, смена года и ставки, включение дат, точность копеек, неполное покрытие ставок, неверные даты, отсутствие источника, возвраты, повторные ID, частичные оплаты и переплата.
 
 Об ошибке сообщайте через Issue репозитория: версия браузера, обезличенный синтетический пример, ожидаемый и фактический результат. Не прикладывайте выписки, документы дела, ФИО, телефоны или номера счетов.
+
+## Договорная неустойка
+
+[Открыть калькулятор](contract-penalty.html). Укажите постоянную базу, дневную ставку и границы расчёта. Обе даты входят в период. Сверьте условия договора и применимость предела. Калькулятор не прогнозирует решение суда.
+
+## JavaScript API
+
+Модуль [calculators.js](src/calculators.js) работает без сетевого сервиса. В браузере доступен объект LegalCalculators. Для Node.js запустите пример из папки tools.
+
+```js
+const { balance, reconciliation, interest } = require('./src/calculators.js');
+console.log(balance({principal:'50000', opening:'2026-03-01', asOf:'2026-03-31',
+  payments:'2026-03-02;20000;A1'}).balance); // 30000.00
+console.log(reconciliation({debt:'1000', entries:'2026-03-02;списание;1000;A1'}));
+console.log(interest({principal:'10000', from:'2024-01-01', to:'2024-01-01',
+  rates:'2024-01-01;2024-01-01;10', source:'Учебный пример', checkedOn:'2026-12-20'}));
+```
+
+Денежные суммы передавайте строками в рублях. Каждую операцию или период ставки начинайте с новой строки. Порядок полей показан в примере. При некорректных данных модуль выбрасывает исключение. Для JSON-каталога используйте [catalog.json](../catalog.json).
