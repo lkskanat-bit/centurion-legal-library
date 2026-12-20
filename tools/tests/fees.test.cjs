@@ -53,3 +53,30 @@ test('Незаполненные связи и нулевая цена',()=>{
  assert.throws(()=>combined(1,[person,org],[req(1,0)]),/не участвует/);
  assert.throws(()=>combined(0,[person],[req('0',0)]),/больше нуля/);
 });
+const exempt={type:'free'},law={type:'law'},pct=value=>({type:'pct',value}),sum=value=>({type:'sum',value});
+const row=(price,...rel)=>({...req(price,...rel.map((_,i)=>i)),rel});
+test('Льготы на разных строках одной пары соистцов',()=>{
+ verify(0,[person,org],[row(1000000,pct('50'),null),row(0,exempt,sum('2000'))],26750);
+ verify(0,[person,person],[row(0,exempt,null),row(0,null,exempt)],3000);
+ verify(0,[person,org],[row(0,exempt,exempt)],0);
+});
+test('Вычеты и применение один раз на группу АПК',()=>{
+ verify(1,[person],[row(800000,law),row(700000,law)],15000);
+ verify(0,[person],[row(1500000,law)],5000);
+ verify(1,[person,org],[row(1500000,law,null)],42500);
+ assert.equal(fee(1,1500000,'claim',true),1500000n);
+});
+test('АПК: исключение части цены только у освобождённого',()=>{
+ verify(1,[person,org],[row(100000,exempt,null),row(100000,null,null)],12500);
+ verify(1,[person],[row(100000,pct('50')),row(100000,pct('50'))],7500);
+ verify(1,[person],[row(100000,sum('500')),row(100000,sum('1000'))],13500);
+});
+test('Отказ при неопределённых и несовместимых льготах',()=>{
+ for(const r of [pct(''),pct('-1'),pct('100,01'),sum('3000,01')])assert.throws(()=>combined(0,[person],[row(0,r)]));
+ for(const r of [pct('25'),law])assert.throws(()=>combined(1,[person],[row(100000,r),row(120000,null)]));
+});
+test('Копейки и полное освобождение имеют приоритет',()=>{
+ assert.equal(combined(0,[person],[row(0,pct('12,34'))]).value,262980n);
+ assert.equal(combined(0,[person],[row(0,sum('0,01'))]).value,299999n);
+ verify(0,[free],[row(0,sum('99999'))],0);
+});

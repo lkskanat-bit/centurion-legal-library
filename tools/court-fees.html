@@ -14,22 +14,23 @@ input,select{min-height:48px}button{cursor:pointer;width:auto;font-weight:600;pa
 </style>
 <main><small>Центурион · Российская Федерация</small><h1>Судебная госпошлина</h1>
 <section><form autocomplete="off">
-<label>Режим<select id="mode"><option>Одно обращение</option><option>Несколько истцов или требований</option></select></label>
+<label>Режим<select id="mode"><option>Одно обращение</option><option>Истцы, требования и льготы</option></select></label>
 <label>Суд<select id="court"><option>Общая юрисдикция и мировые судьи</option><option>Арбитражный суд</option></select></label>
 <div id="single"><label>Обращение<select id="kind"></select></label>
 <label id="who">Заявитель<select id="party"><option>Физическое лицо</option><option>Организация</option></select></label>
 <label id="price">Цена иска или требования, ₽<input id="amount" inputmode="decimal" placeholder="Например, 350 000,50"></label>
-<label id="relief">Льгота<select id="benefit"><option>Без льготы</option><option>Пункт 3 ст. 333.36 НК РФ</option></select></label>
+<label id="relief">Льгота<select id="benefit"><option>Без льготы</option><option>Пункт 3 ст. 333.36 НК РФ</option><option>Полное освобождение</option><option>Уменьшить на %</option><option>Уменьшить на сумму, ₽</option></select></label>
+<label id="cutLabel" hidden><span id="cutTitle"></span><input id="singleCut" inputmode="decimal"></label>
 <small id="hint"></small></div>
 <div id="multi" hidden>
-<small>Одна строка на самостоятельное требование. Для общего требования отметьте всех, кто его заявляет. Для личного — только его истца. После добавления истца отметьте его в нужных требованиях ниже.</small>
+<small>Здесь можно рассчитать и одно требование для одного истца. Одна строка на самостоятельное требование. Для общего требования отметьте всех, кто его заявляет. Для личного — только его истца. После добавления истца отметьте его в нужных требованиях ниже.</small>
 <h2>Истцы</h2><div id="people"></div><button class="add" type="button" id="addPerson">+ Истец</button>
 <h2>Требования</h2><small id="scheme"></small><div id="claims"></div><button class="add" type="button" id="addClaim">+ Требование</button>
-<details><summary>Как учитывать льготы и связанные суммы</summary>Отметка об освобождении относится ко всем требованиям этого истца. Его доля не переносится на остальных. При частичных льготах или льготах только по части требований нужен отдельный расчёт. Составляющие единой цены требования вводите одной суммой. Специальные ставки и исключения из общих правил здесь не учтены. При делении остаток в копейках распределяется по порядку истцов в пределах одной ставки.</details>
+<details><summary>Как учитывать льготы и связанные суммы</summary>Отметка об освобождении относится ко всем требованиям этого истца. Его доля не переносится на остальных. При смене вида требования его льготы сбрасываются. При смене суда вычет по НК нужно выбрать заново. Для отдельной льготы выберите её рядом с участником требования. Процент и сумму уменьшения вводите только при наличии основания, например определения суда. Указывайте, на сколько снижена пошлина, а не сколько осталось заплатить. Не учитывайте отсрочку как скидку. Вычет по НК доступен только для оценимых требований при подтверждённом праве. При расчёте общего требования вычет применяется к ставке до деления на число участников. В арбитраже для одного состава истцов освобождённые строки исключаются из цены для данного истца, а вычет применяется один раз к оставшейся группе. Для разных процентных льгот внутри группы укажите подтверждённые суммы уменьшения в рублях. Составляющие единой цены требования вводите одной суммой. Специальные ставки и исключения из общих правил здесь не учтены. При делении остаток в копейках распределяется по порядку истцов в пределах одной ставки.</details>
 </div><div><button type="reset">Сбросить</button></div></form>
 <article aria-live="polite"><div>Расчётная сумма</div><output id="total">—</output><p id="detail"></p><p id="basis"></p><button id="copy" disabled>Скопировать расчёт</button><p id="msg"></p><textarea id="manual" rows="7" readonly hidden aria-label="Текст расчёта"></textarea></article></section>
 <footer>Ставки сверены 20.12.2026 для обращений после 08.09.2024. Режим для нескольких участников предназначен для исков. Отдельно проверьте льготы, зачёт ранее уплаченных сумм, специальные правила и реквизиты суда. По умолчанию льготы не применяются. Сумма округляется один раз до копеек.
-<p>НК РФ · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/1cfcdcc5936cbfc3ea52f964201a1bb6002be313/">ст. 333.19</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/fd44625defd599290366d418d3be13d277f1515d/">ст. 333.21</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/61fdaaad02ecf7772dc9e0331d21c7ddc3323d4f/">ст. 333.36</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_522783/">Пленум ВС РФ № 39, п. 14–17</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_39570/7323db566b767e88542acc5ac8c780f5b6ef8e1c/">ст. 91 ГПК РФ</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/3f07dff7b8883accd56a8f086a9d92bfda786e5e/">ст. 333.22 НК РФ</a></p></footer></main>
+<p>НК РФ · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/1cfcdcc5936cbfc3ea52f964201a1bb6002be313/">ст. 333.19</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/fd44625defd599290366d418d3be13d277f1515d/">ст. 333.21</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/61fdaaad02ecf7772dc9e0331d21c7ddc3323d4f/">ст. 333.36</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_522783/">Пленум ВС РФ № 39, п. 14–17</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_39570/7323db566b767e88542acc5ac8c780f5b6ef8e1c/">ст. 91 ГПК РФ</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/3f07dff7b8883accd56a8f086a9d92bfda786e5e/">ст. 333.22 НК РФ</a></p><a target="_blank" rel="noopener noreferrer" href="https://www.consultant.ru/document/cons_doc_LAW_28165/1059c2aec85339ac38a3525d80fdd0e8d043b132/">Ст. 333.37 НК РФ</a></footer></main>
 <script>
 'use strict';
 // Нижняя граница в рублях, база в рублях, ставка в сотых долях процента.
@@ -79,8 +80,9 @@ function calculate(c,k,p,s,b){
  if(order){
   detail+='\n50% от пошлины по имущественному иску.';basis+=' и подп. 1 того же пункта';
   if(c){detail+=' Минимум 8 000 ₽.';if(n<16000000000n)n=16000000000n}
- }else if(!c&&b){
-  n=n>25000000000n?n-25000000000n:0n;detail+='\nЛьгота: вычет в пределах 25 000 ₽.';basis+=' · п. 3 ст. 333.36 НК РФ'
+ }else if(b){
+  const cut=c?55000000000n:25000000000n;
+  n=n>cut?n-cut:0n;detail+='\nЛьгота: вычет в пределах '+rub(cut/10000n)+'.';basis+=' · п. 3 ст. '+(c?'333.37':'333.36')+' НК РФ'
  }
  const d=order?20000n:10000n;
  return {value:(n+d/2n)/d,detail,basis};
@@ -103,6 +105,7 @@ function combined(c,people,claims){
    group.sum+=amount;title+=' ('+rub(amount)+')';
   }
   group.rows.push(title);
+  (group.items??=[]).push({i,amount:v.kind==='claim'?parsePrice(v.price):0n,rel:v.rel||[]});
  });
  const missing=people.findIndex((_,i)=>!used.has(i));
  if(missing>=0)throw Error('Истец №'+(missing+1)+' не участвует ни в одном требовании. Назначьте его или удалите.');
@@ -111,22 +114,52 @@ function combined(c,people,claims){
   const amount=(g.sum/100n)+'.'+String(g.sum%100n).padStart(2,'0');
   const label=g.kind==='claim'?'Имущественное':g.kind==='non'?'Неимущественное':'Без оценки';
   lines.push(label+' · '+g.rows.join(' + '));
-  const shares=new Map();
+
   for(const id of g.ids){
-   const fee=calculate(c,g.kind==='claim'?'claim':'non',people[id].org?1:0,amount,false);
-   if(!byRate.has(fee.value))byRate.set(fee.value,[]);
-   byRate.get(fee.value).push(id);
+   const person=people[id],ctx='Истец №'+(id+1)+' · '+(person.org?'организация':'физлицо / ИП');
+   const fee=calculate(c,g.kind==='claim'?'claim':'non',person.org?1:0,amount,false);
    if(id===g.ids[0]&&g.kind==='claim')lines.push(fee.detail);
+   const entries=g.items.map(item=>({...item,...(item.rel[id]||{type:'none'})}));
+   const active=person.free?[]:entries.filter(e=>e.type!=='free');
+   if(!active.length){lines.push(ctx+' · '+rub(fee.value)+' ÷ '+n+' · полное освобождение → 0 ₽');continue}
+   let rate=fee.value,reason='',cut=0n,percent=0n;
+   const bad=msg=>{throw Error(ctx+', требования '+entries.map(e=>'№'+(e.i+1)).join(', ')+': '+msg)};
+   if(active.length!==entries.length){
+    const base=active.reduce((a,e)=>a+e.amount,0n);
+    rate=calculate(c,'claim',0,(base/100n)+'.'+String(base%100n).padStart(2,'0'),false).value;
+    reason='освобождение по '+entries.filter(e=>e.type==='free').map(e=>'№'+(e.i+1)).join(', ')+', облагаемая цена '+rub(base)+'; ';
+   }
+   if(active.some(e=>e.type==='law')){
+    if(g.kind!=='claim'||!active.every(e=>e.type==='law'))bad('для единой цены выберите вычет по НК по всем облагаемым строкам либо укажите подтверждённое уменьшение в рублях.');
+    const limit=c?5500000n:2500000n;
+    reason+='п. 3 ст. '+(c?'333.37':'333.36')+' НК РФ: '+rub(rate)+' − '+rub(rate<limit?rate:limit)+'; ';
+    rate=rate>limit?rate-limit:0n;
+   }
+   for(const e of active){
+    if(e.type!=='pct'&&e.type!=='sum')continue;
+    let v;
+    try{v=parsePrice(e.value||'')}catch{bad('укажите положительное уменьшение по №'+(e.i+1)+' с точностью до двух знаков.')}
+    if(e.type==='pct'){
+     if(v>10000n)bad('уменьшение не может превышать 100%.');
+     if(percent&&percent!==v)bad('для разных процентов укажите подтверждённое уменьшение в рублях.');
+     percent=v;
+    }else{cut+=v;reason+='№'+(e.i+1)+' минус '+rub(v)+'; '}
+   }
+   if(percent&&!active.every(e=>e.type==='pct'))bad('процент задаётся для всей облагаемой группы. Укажите его во всех строках или задайте уменьшение в рублях.');
+   const key=String(rate);
+   if(!byRate.has(key))byRate.set(key,[]);
+   byRate.get(key).push({id,ctx,rate,cut,percent,reason,bad});
   }
-  for(const [rate,ids] of byRate){
-   const paid=ids.filter(id=>!people[id].free);
-   const target=(rate*BigInt(paid.length)+n/2n)/n;
-   const extra=target-rate/n*BigInt(paid.length);
-   paid.forEach((id,j)=>shares.set(id,rate/n+(BigInt(j)<extra?1n:0n)));
-   ids.forEach(id=>{
-    const share=shares.get(id)||0n;
-    totals[id]+=share;
-    lines.push('Истец №'+(id+1)+' · '+(people[id].org?'организация':'физлицо / ИП')+' · '+rub(rate)+' ÷ '+n+(people[id].free?' · освобождён':'')+' → '+rub(share));
+  for(const group of byRate.values()){
+   const rate=group[0].rate,count=BigInt(group.length);
+   const extra=(rate*count+n/2n)/n-rate/n*count;
+   group.forEach(({id,ctx,cut,percent,reason,bad},j)=>{
+    const share=rate/n+(BigInt(j)<extra?1n:0n);
+    if(cut>share)bad('уменьшение больше доли '+rub(share)+'.');
+    const due=percent?(share*(10000n-percent)+5000n)/10000n:share-cut;
+    totals[id]+=due;
+    const reduction=percent?' − '+String(Number(percent)/100).replace('.',',')+'% ('+rub(share-due)+')':cut?' − '+rub(cut):'';
+    lines.push(ctx+' · '+reason+rub(rate)+' ÷ '+n+' = '+rub(share)+reduction+' → '+rub(due));
    });
   }
   lines.push('');
@@ -139,9 +172,19 @@ let report='',people=[],claims=[];
 function initMulti(){
  people=[{org:false,free:false}];claims=[{kind:'claim',price:'',ids:[0]}];draw();
 }
+function reliefRow(q,i,p,j){
+ const chosen=q.ids.includes(j),r=q.rel?.[j]||{type:'none'};
+ const options=[['none','Без льготы'],['free','Полное освобождение'],['pct','Уменьшить на %'],['sum','Уменьшить на сумму, ₽']];
+ if(q.kind==='claim')options.push(['law','Вычет по п. 3 ст. '+(court.selectedIndex?'333.37':'333.36')+' НК РФ']);
+ return `<label class="tick"><input type="checkbox" data-row="${i}" data-id="${j}" ${chosen?'checked':''}>Истец №${j+1} · ${p.org?'организация':'физлицо / ИП'}</label>`+
+ (!chosen?'':p.free?'<p><small>Полное освобождение по всем требованиям</small></p>':
+ `<label>Льгота истца №${j+1}<select data-rel="${i}" data-id="${j}">${options.map(([k,label])=>`<option value="${k}" ${r.type===k?'selected':''}>${label}</option>`).join('')}</select></label>`+
+ (['pct','sum'].includes(r.type)?`<label>Уменьшение ${r.type==='pct'?'в процентах':'в рублях'}<input inputmode="decimal" data-cut="${i}" data-id="${j}" placeholder="${r.type==='pct'?'Например, 50':'Например, 1 500'}"></label>`:''));
+}
 function draw(){
  $('people').innerHTML=people.map((p,i)=>`<fieldset><legend>Истец №${i+1}</legend><label>Статус<select data-person="${i}"><option>Физлицо / ИП</option><option ${p.org?'selected':''}>Организация</option></select></label><label class="tick"><input type="checkbox" data-free="${i}" ${p.free?'checked':''}>Полностью освобождён</label><button type="button" class="remove" data-rmp="${i}" ${people.length===1?'disabled':''}>Удалить истца</button></fieldset>`).join('');
- $('claims').innerHTML=claims.map((q,i)=>`<fieldset><legend>Требование №${i+1}</legend><label>Вид<select data-kind="${i}"><option value="claim">Имущественное с оценкой</option><option value="non" ${q.kind==='non'?'selected':''}>Неимущественное</option><option value="flat" ${q.kind==='flat'?'selected':''}>Имущественное без оценки</option></select></label><label ${q.kind!=='claim'?'hidden':''}>Общая цена требования, ₽<input data-price="${i}" inputmode="decimal" placeholder="Например, 250 000"></label>Кто заявляет${people.map((p,j)=>`<label class="tick"><input type="checkbox" data-row="${i}" data-id="${j}" ${q.ids.includes(j)?'checked':''}>Истец №${j+1} · ${p.org?'организация':'физлицо / ИП'}</label>`).join('')}<button class="remove" type="button" data-rmq="${i}" ${claims.length===1?'disabled':''}>Удалить требование</button></fieldset>`).join('');
+ $('claims').innerHTML=claims.map((q,i)=>`<fieldset><legend>Требование №${i+1}</legend><label>Вид<select data-kind="${i}"><option value="claim">Имущественное с оценкой</option><option value="non" ${q.kind==='non'?'selected':''}>Неимущественное</option><option value="flat" ${q.kind==='flat'?'selected':''}>Имущественное без оценки</option></select></label><label ${q.kind!=='claim'?'hidden':''}>Общая цена требования, ₽<input data-price="${i}" inputmode="decimal" placeholder="Например, 250 000"></label>Кто заявляет${people.map((p,j)=>reliefRow(q,i,p,j)).join('')}<button class="remove" type="button" data-rmq="${i}" ${claims.length===1?'disabled':''}>Удалить требование</button></fieldset>`).join('');
+ document.querySelectorAll('[data-cut]').forEach(el=>el.value=claims[el.dataset.cut].rel[el.dataset.id].value);
  document.querySelectorAll('[data-price]').forEach(el=>el.value=claims[el.dataset.price].price);
 }
 $('multi').onclick=e=>{
@@ -149,7 +192,7 @@ $('multi').onclick=e=>{
  if(e.target.id==='addPerson'){people.push({org:false,free:false})}
  else if(e.target.id==='addClaim'){claims.push({kind:'claim',price:'',ids:people.length===1?[0]:[]})}
  else if(d.rmp!==undefined&&people.length>1){
-  const i=+d.rmp;people.splice(i,1);claims.forEach(q=>q.ids=q.ids.filter(j=>j!==i).map(j=>j>i?j-1:j))
+  const i=+d.rmp;people.splice(i,1);claims.forEach(q=>{q.ids=q.ids.filter(j=>j!==i).map(j=>j>i?j-1:j);q.rel?.splice(i,1)})
  }else if(d.rmq!==undefined&&claims.length>1)claims.splice(+d.rmq,1);
  else return;
  draw();render();
@@ -157,10 +200,13 @@ $('multi').onclick=e=>{
 function changeMulti(el){
  const d=el.dataset;
  if(d.person!==undefined){people[d.person].org=!!el.selectedIndex;draw()}
- if(d.free!==undefined)people[d.free].free=el.checked;
+ if(d.free!==undefined){people[d.free].free=el.checked;for(const q of claims)if(q.rel)delete q.rel[d.free];draw()}
+ if(d.rel!==undefined){const q=claims[d.rel];(q.rel??=[])[d.id]={type:el.value,value:''};draw()}
+ if(d.cut!==undefined)claims[d.cut].rel[d.id].value=el.value;
+ if(el===court){for(const q of claims)q.rel?.forEach((r,j)=>{if(r?.type==='law')delete q.rel[j]});draw()}
  if(d.price!==undefined)claims[d.price].price=el.value;
- if(d.kind!==undefined){claims[d.kind].kind=el.value;el.closest('fieldset').querySelector('[data-price]').parentElement.hidden=el.value!=='claim'}
- if(d.row!==undefined){const q=claims[d.row],j=+d.id;q.ids=el.checked?[...q.ids,j].sort((a,b)=>a-b):q.ids.filter(x=>x!==j)}
+ if(d.kind!==undefined){claims[d.kind].kind=el.value;claims[d.kind].rel=[];draw()}
+ if(d.row!==undefined){const q=claims[d.row],j=+d.id;q.ids=el.checked?[...q.ids,j].sort((a,b)=>a-b):q.ids.filter(x=>x!==j);if(q.rel)delete q.rel[j];draw()}
 }
 
 function fill(){
@@ -173,19 +219,36 @@ function render(){
  $('single').hidden=multi;$('multi').hidden=!multi;
  $('scheme').textContent=court.selectedIndex?'Денежные требования одного состава истцов суммируются. Разные составы рассчитываются отдельно.':'Каждое самостоятельное требование рассчитывается отдельно.';
  const c=court.selectedIndex,k=kind.value,rule=kinds[k][c+1];
- $('who').hidden=rule.length!==3;$('price').hidden=rule.length!==1;$('relief').hidden=c!==0||k!=='claim';
+ $('who').hidden=rule.length!==3;$('price').hidden=rule.length!==1;const benefit=$('benefit'),choice=benefit.selectedIndex;
+ $('relief').hidden=k==='debtor';benefit.options[1].disabled=benefit.options[1].hidden=k!=='claim';
+ $('cutLabel').hidden=choice<3;$('cutTitle').textContent=choice===3?'Уменьшение в процентах':'Уменьшение в рублях';$('benefit').options[1].textContent='Пункт 3 ст. '+(c?'333.37':'333.36')+' НК РФ';
  $('hint').textContent=k==='order'?(c?'Только договорный денежный долг по п. 1 ст. 229.2 АПК РФ.':'Только денежные требования по ст. 121–122 ГПК РФ.'):'';
  if(k==='secure')$('hint').textContent='Не для предварительной защиты авторских и смежных прав в интернете.';
- if(!$('relief').hidden)$('hint').textContent='Вычет применяйте только при наличии права по п. 2 и 3 ст. 333.36 НК РФ, например по иску потребителя о защите его прав.';
+ if(k==='claim'&&choice===1)$('hint').textContent='Вычет применяйте только при наличии права по п. 2 и 3 ст. '+(c?'333.37':'333.36')+' НК РФ.';
+ if(choice>=2)$('hint').textContent+=' Проверьте основание освобождения или снижения. Укажите размер уменьшения, а не остаток к уплате.';
  $('msg').textContent='';$('manual').hidden=true;$('manual').value='';report='';
  try{
- const r=multi?combined(c,people,claims):calculate(c,k,$('party').selectedIndex,$('amount').value,$('benefit').selectedIndex);
+ const r=multi?combined(c,people,claims):calculate(c,k,$('party').selectedIndex,$('amount').value,choice===1);
+ if(!multi&&choice>=2){
+  const before=r.value;
+  let why='Полное освобождение';
+  if(choice===2)r.value=0n;
+  else{
+   let v;
+   try{v=parsePrice($('singleCut').value)}catch{throw Error('Введите положительное уменьшение с точностью до двух знаков.')}
+   if(choice===3&&v>10000n)throw Error('Уменьшение не может превышать 100%.');
+   if(choice===4&&v>before)throw Error('Уменьшение превышает пошлину.');
+   r.value=choice===3?(before*(10000n-v)+5000n)/10000n:before-v;
+   why='Уменьшение '+(choice===3?'на '+String(Number(v)/100).replace('.',',')+'%':'в рублях');
+  }
+  r.detail+='\nДо льготы: '+rub(before)+'\n'+why+': −'+rub(before-r.value);
+ }
  $('total').textContent=rub(r.value);$('detail').textContent=r.detail;$('basis').textContent=r.basis;
- report=[court.selectedOptions[0].text,multi?'Составной иск':kinds[k][0],multi||$('who').hidden?'':$('party').selectedOptions[0].text,r.detail,'Госпошлина: '+rub(r.value),r.basis,document.querySelectorAll('footer a')[c].href,multi?document.querySelectorAll('footer a')[3].href:''].filter(Boolean).join('\n');
- }catch(e){$('total').textContent='—';$('basis').textContent='';$('detail').textContent=multi||$('amount').value?e.message:'Введите цену требования для расчёта.'}
+ report=[court.selectedOptions[0].text,multi?'Составной иск':kinds[k][0],multi||$('who').hidden?'':$('party').selectedOptions[0].text,r.detail,'Госпошлина: '+rub(r.value),r.basis,document.querySelectorAll('footer a')[c].href,multi?document.querySelectorAll('footer a')[3].href:'',/333\.3[67]/.test(r.detail+r.basis)?document.querySelectorAll('footer a')[c?6:2].href:''].filter(Boolean).join('\n');
+ }catch(e){$('total').textContent='—';$('basis').textContent='';$('detail').textContent=multi||rule.length!==1||$('amount').value?e.message:'Введите цену требования для расчёта.'}
  $('copy').disabled=!report;
 }
-form.oninput=e=>{changeMulti(e.target);if(e.target===court)fill();if([kind,court].includes(e.target))$('benefit').selectedIndex=0;render()};
+form.oninput=e=>{changeMulti(e.target);if(e.target===court)fill();if([kind,court,$('party')].includes(e.target))$('benefit').selectedIndex=0;if([kind,court,$('party'),$('benefit')].includes(e.target))$('singleCut').value='';render()};
 form.onsubmit=e=>e.preventDefault();
 form.onreset=()=>setTimeout(()=>{initMulti();fill();kind.value='claim';render()},0);
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(report);$('msg').textContent='Расчёт скопирован.'}catch{const t=$('manual');t.hidden=false;t.value=report;t.select();$('msg').textContent='Скопируйте выделенный текст.'}};
